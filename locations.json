@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Hanoi Events location library",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-25",
     "source_type": "google_sheets",
     "source_sheet": "Locations",
     "spreadsheet_id": "1ZRB-PNCzlr3oUZLuDVxXnS4odvZ5Vzp0u4cA-t8lpz8",
-    "total_locations": 73,
-    "mapped_locations": 66,
+    "total_locations": 75,
+    "mapped_locations": 68,
     "unmapped_locations": 7,
     "note": "Locations are keyed by canonical venue name from the Google Sheet."
   },
@@ -374,6 +374,16 @@
     "Chau & Co Gallery, 298 Võ Chí Công": {
       "latitude": 21.0706487613611,
       "longitude": 105.809613570616,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Ở đây. Nhà tôi - Vườn Hạ Hiên, Ngõ 532 Ngọc Thụy": {
+      "latitude": 21.0638205408407,
+      "longitude": 105.870829898324,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Viện Goethe Hà Nội, 56-60 Nguyễn Thái Học": {
+      "latitude": 21.03020918674,
+      "longitude": 105.837745947721,
       "coordinate_source": "Google Sheet - Locations"
     }
   }
