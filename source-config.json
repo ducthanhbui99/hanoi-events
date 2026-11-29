@@ -4,12 +4,22 @@
   "spreadsheet_id": "1ZRB-PNCzlr3oUZLuDVxXnS4odvZ5Vzp0u4cA-t8lpz8",
   "sheets": {
     "events": "Events",
-    "locations": "Locations"
+    "locations": "Locations",
+    "archive": "Archive"
   },
   "output_files": {
     "events": "events.json",
     "locations": "locations.json"
   },
   "publish_branch": "main",
-  "updated_at": "2026-11-15"
+  "updated_at": "2026-11-29",
+  "archive_policy": {
+    "enabled": true,
+    "field": "End Date",
+    "operator": "strictly_before_publish_date",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "keep_blank_end_date": true,
+    "publish_archive": false,
+    "verify_copy_before_removing_source": true
+  }
 }
