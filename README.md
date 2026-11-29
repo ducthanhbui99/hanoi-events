@@ -14,12 +14,7 @@ Website tải `events.json` và `locations.json` khi mở trang, sau đó ghép 
 
 ## Dataset hiện tại
 
-- Sự kiện: **177**
-- Địa điểm đã lưu tọa độ: **51**
-- Sự kiện hiện có marker: **163**
-- Sự kiện chưa có marker: **14**
-
-Các event chưa có tọa độ vẫn xuất hiện trong danh sách.
+Xem metadata trong `events.json` và `locations.json` để biết số liệu mới nhất. Các event chưa có tọa độ vẫn xuất hiện trong danh sách.
 
 ## Quy tắc ngày
 
@@ -46,19 +41,22 @@ https://docs.google.com/spreadsheets/d/1ZRB-PNCzlr3oUZLuDVxXnS4odvZ5Vzp0u4cA-t8l
 
 - Sheet sự kiện: `Events`
 - Sheet địa điểm: `Locations`
+- Sheet lịch sử: `Archive` (không publish lên website)
 - Output tương ứng: `events.json` và `locations.json`
 - Google Sheet này là source of truth cho các lần publish hàng tuần.
-## Cập nhật hàng tuần
+## Lệnh: Publish Hanoi Events
 
-Workflow đề xuất:
+Khi người dùng yêu cầu "Publish Hanoi Events", thực hiện theo thứ tự:
 
-1. Chuẩn hóa danh sách sự kiện tuần mới.
-2. Cập nhật `events.json`.
-3. Với venue mới, nếu có tọa độ xác minh được thì bổ sung vào `locations.json`.
-4. Không cần sửa `index.html` trừ khi thay đổi giao diện hoặc logic.
-5. Commit vào branch `main`; GitHub Pages tự deploy.
+1. Đọc source-config.json và Google Sheet master trực tiếp. Xác định ngày chạy theo múi giờ Asia/Ho_Chi_Minh.
+2. Kiểm tra header Events, Archive và Locations; đọc tất cả dòng dữ liệu. Tạo Archive nếu chưa có, với cùng header Events.
+3. Chọn mọi dòng Events có End Date hợp lệ và nhỏ hơn ngày chạy. Giữ lại ngày kết thúc bằng ngày chạy, ngày tương lai và End Date trống (kể cả recurrence). Không suy diễn ngày kết thúc từ Start Date. Báo lỗi ngày không hợp lệ.
+4. Append các dòng hết hạn vào Archive theo thứ tự gốc, giữ dữ liệu, kiểu ngày, link, định dạng; không ghi đè lịch sử. Kiểm tra nội dung đã sao chép và nguồn chưa thay đổi trước khi xóa các dòng nguồn từ dưới lên. Nếu lần trước gián đoạn, đối chiếu Archive để tránh append trùng; không xóa dữ liệu khi chưa xác minh bản sao.
+5. Đọc lại Events và Archive, xác minh số dòng được bảo toàn và không còn End Date trước ngày chạy trong Events.
+6. Generate events.json chỉ từ Events còn lại; giữ recurrence, ngày, giờ, status. Blank Status = Active; loại Cancelled/Canceled/Hidden khỏi website. Giữ category cũ khi phù hợp, tự phân nhóm nếu trống. Validate ngày, recurrence, duplicate và venue. Generate locations.json từ toàn bộ Locations, không xóa thư viện tọa độ cũ.
+7. Fetch SHA hiện tại, commit hai JSON lên main; giữ nguyên index.html. Kiểm tra nội dung sau commit và báo số archived, remaining, published, mapped/unmapped, recurrence, lỗi và commit SHA.
 
-Một event trong `events.json` không cần chứa latitude/longitude. Website tự tìm tọa độ theo trường `venue` trong `locations.json`.
+Đây là quy trình cho lệnh chat, không phải job tự chạy theo lịch. Archive chỉ lưu trong Google Sheet, không export công khai. Website ghép tọa độ theo venue.
 
 ## Chạy local
 
