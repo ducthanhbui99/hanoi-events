@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Hanoi Events location library",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-12-04",
     "source_type": "google_sheets",
     "source_sheet": "Locations",
     "spreadsheet_id": "1ZRB-PNCzlr3oUZLuDVxXnS4odvZ5Vzp0u4cA-t8lpz8",
-    "total_locations": 75,
-    "mapped_locations": 68,
+    "total_locations": 79,
+    "mapped_locations": 72,
     "unmapped_locations": 7,
     "note": "Locations are keyed by canonical venue name from the Google Sheet."
   },
@@ -384,6 +384,26 @@
     "Viện Goethe Hà Nội, 56-60 Nguyễn Thái Học": {
       "latitude": 21.03020918674,
       "longitude": 105.837745947721,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Đại sứ quán Séc, 13 Chu Văn An": {
+      "latitude": 21.032168246828,
+      "longitude": 105.836645451886,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "AHL Studio, 99 An Dương Vương": {
+      "latitude": 21.0897601631038,
+      "longitude": 105.809568386381,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Kinerge Studio, 101A Nguyễn Khuyến": {
+      "latitude": 21.0284573877265,
+      "longitude": 105.838194491691,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Làng Bắc Cầu": {
+      "latitude": 21.0738330932873,
+      "longitude": 105.851502906355,
       "coordinate_source": "Google Sheet - Locations"
     }
   }
