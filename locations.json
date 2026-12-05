@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Hanoi Events location library",
-    "updated_at": "2026-12-04",
+    "updated_at": "2026-12-05",
     "source_type": "google_sheets",
     "source_sheet": "Locations",
     "spreadsheet_id": "1ZRB-PNCzlr3oUZLuDVxXnS4odvZ5Vzp0u4cA-t8lpz8",
-    "total_locations": 79,
-    "mapped_locations": 72,
+    "total_locations": 81,
+    "mapped_locations": 74,
     "unmapped_locations": 7,
     "note": "Locations are keyed by canonical venue name from the Google Sheet."
   },
@@ -404,6 +404,16 @@
     "Làng Bắc Cầu": {
       "latitude": 21.0738330932873,
       "longitude": 105.851502906355,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Không gian văn hóa Ký ức Hà Nội, 11A Ngũ Xá": {
+      "latitude": 21.0461756984379,
+      "longitude": 105.842189032892,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Biệt thự di sản, 46 Hàng Bài": {
+      "latitude": 21.0207931731262,
+      "longitude": 105.85199001389,
       "coordinate_source": "Google Sheet - Locations"
     }
   }
