@@ -7,8 +7,8 @@
     "source_sheet": "Events",
     "source_file": "Hanoi Events - Master",
     "spreadsheet_id": "1ZRB-PNCzlr3oUZLuDVxXnS4odvZ5Vzp0u4cA-t8lpz8",
-    "total_events": 44,
-    "mapped_events": 43,
+    "total_events": 43,
+    "mapped_events": 42,
     "unmapped_events": 1,
     "recurring_events": 7,
     "timezone": "Asia/Saigon"
@@ -719,25 +719,6 @@
     },
     {
       "id": 38,
-      "name": "Japanese Film Fest",
-      "url": "https://www.facebook.com/photo/?fbid=1564322752383632&set=a.229749065841014",
-      "venue": "Trung tâm chiếu phim quốc gia, 87 Láng Hạ",
-      "event_type": "Trải nghiệm, giao lưu",
-      "type_group": "Trải nghiệm, giao lưu",
-      "schedule_raw": "11/12/2026 – 26/12/2026",
-      "note": null,
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-26",
-      "start_time": null,
-      "end_time": null,
-      "date_precision": "range",
-      "recurrence": null,
-      "filter_start_date": "2026-12-11",
-      "filter_end_date": "2026-12-26",
-      "status": "Active"
-    },
-    {
-      "id": 39,
       "name": "Chiếu phim và thảo luận chủ đề \"Hoa Hồng Từ Xứ Thơ\"",
       "url": "https://www.instagram.com/p/DghQHUOpbGw/",
       "venue": "COMPLEX 01",
@@ -756,7 +737,7 @@
       "status": "Active"
     },
     {
-      "id": 40,
+      "id": 39,
       "name": "CHUỖI GIẢI MÃ “TỰ TIN CHẠM TUỒNG”",
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02yLMc9THt7PBVwgRhTZer7FUVZH9JMSsUDCWsfy65uJV3yHXafgRdi75ACVLLuCq7l&id=61578551438994",
       "venue": "Trung tâm Giao lưu Văn hóa Phố cổ Hà Nội, 50 Đào Duy Từ",
@@ -775,7 +756,7 @@
       "status": "Active"
     },
     {
-      "id": 41,
+      "id": 40,
       "name": "Chương trình “Trà đàm”",
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Gy7P3tBb9ox7JWGc8s9mYzYhEAARKT3p9XVKNpYyTLPPait6NWyhL3W1g2HY5GD4l&id=61578551438994",
       "venue": "Hội quán Phúc Kiến, 40 Lãn Ông",
@@ -794,7 +775,7 @@
       "status": "Active"
     },
     {
-      "id": 42,
+      "id": 41,
       "name": "Triển lãm Hội họa & Điêu khắc “Mạch Nối”",
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0K1PJdNZWaaX83qfRJ6gn6MNhyJi85ZBycvfjxxRAoHnf4bB4vTNj8gR7zK6x4dAyl&id=61578551438994",
       "venue": "Trung tâm Văn hóa Nghệ thuật, 22 Hàng Buồm",
@@ -813,7 +794,7 @@
       "status": "Active"
     },
     {
-      "id": 43,
+      "id": 42,
       "name": "Tour tham quan Hà Nội trải nghiệm mới (nhiều ngày khác nhau)",
       "url": "https://www.facebook.com/photo?fbid=122193037460726617&set=pcb.122193037490726617",
       "venue": "Chưa rõ (nhắn BTC)",
@@ -832,7 +813,7 @@
       "status": "Active"
     },
     {
-      "id": 44,
+      "id": 43,
       "name": "TRIỂN LÃM TRANH « CÒN LẠI » – NGUYỄN VĂN THIỆU",
       "url": "https://www.facebook.com/events/1948293759912798/1948293766579464/?acontext=%7B%22event_action_history%22%3A[%7B%22mechanism%22%3A%22attachment%22%2C%22surface%22%3A%22newsfeed%22%7D]%2C%22ref_notif_type%22%3Anull%7D",
       "venue": "Biệt thự di sản, 46 Hàng Bài",
