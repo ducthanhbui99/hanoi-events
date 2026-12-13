@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Hanoi Events location library",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-13",
     "source_type": "google_sheets",
     "source_sheet": "Locations",
     "spreadsheet_id": "1ZRB-PNCzlr3oUZLuDVxXnS4odvZ5Vzp0u4cA-t8lpz8",
-    "total_locations": 81,
-    "mapped_locations": 74,
+    "total_locations": 82,
+    "mapped_locations": 75,
     "unmapped_locations": 7,
     "note": "Locations are keyed by canonical venue name from the Google Sheet."
   },
@@ -414,6 +414,11 @@
     "Biệt thự di sản, 46 Hàng Bài": {
       "latitude": 21.0207931731262,
       "longitude": 105.85199001389,
+      "coordinate_source": "Google Sheet - Locations"
+    },
+    "Mơ ArtSpace, 136 Hàng Trống": {
+      "latitude": 21.0283533103342,
+      "longitude": 105.85162761794,
       "coordinate_source": "Google Sheet - Locations"
     }
   }
